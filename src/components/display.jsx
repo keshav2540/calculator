@@ -1,8 +1,8 @@
 import sty from './Display.module.css';
-const  Display=()=>{
+const  Display=({displayvalue})=>{
  return(
   <>
-    <input className={sty.display}  type="text" />
+    <input className={sty.display}  type="text" value={displayvalue} readOnly/>
   </>
  )
 }

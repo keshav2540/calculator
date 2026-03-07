@@ -1,6 +1,6 @@
 import sty from "./butcon.module.css";
 
-const Butcon = () => {
+const Butcon = ({onButtonClick}) => {
   const butname = [
     "C",
     "1",
@@ -15,15 +15,19 @@ const Butcon = () => {
     "7",
     "8",
     "/",
-    "9",
     "0",
-    ".",
+    "9",
+     ".",
+     "(",
+     ")",
+    "=",
+   
   ];
   return (
     <>
       <div className={sty.buttonContainer}>
         {butname.map((buttonname) => (
-          <button className={sty.button}>{buttonname}</button>
+          <button key={buttonname} className={sty.button} onClick={()=>onButtonClick(buttonname)}>{buttonname}</button>
         ))}
       </div>
     </>
