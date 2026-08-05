@@ -1,6 +1,24 @@
-.calculator{
-  background-color: antiquewhite;
-  border: 1px solid black;
-  width: 200px;
-  border-radius:5px;
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  background: linear-gradient(135deg, #e5f2ff 0%, #f5eefb 100%);
+}
+
+.calculator {
+  width: min(380px, 100%);
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 32px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 24px 60px rgba(47, 84, 144, 0.16);
+}
+
+.title {
+  margin: 0 0 18px;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #102a43;
+  text-align: center;
 }
