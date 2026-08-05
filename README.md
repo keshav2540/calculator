@@ -1,16 +1,76 @@
-# React + Vite
+# 🧮 Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, clean calculator app built with **React + Vite**. Supports basic arithmetic operations with a modern, minimal UI.
 
-Currently, two official plugins are available:
+## 📸 App UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Calculator UI](https://github.com/user-attachments/assets/2faa05ff-c5f6-44a8-b016-23234df7f8ce)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Basic operations: addition, subtraction, multiplication, division
+- Bracket support `(` `)` for grouped expressions
+- Decimal number support
+- Clear (`C`) button to reset
+- Clean, card-style UI with soft shadows and rounded buttons
+- Built with reusable `Display` and `Button` components
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 19**
+- **Vite 7**
+- CSS Modules for scoped styling
+- Bootstrap (included as a dependency)
+
+## 📁 Project Structure
+
+```
+calculator/
+├── src/
+│   ├── components/
+│   │   ├── display.jsx          # Shows current input/result
+│   │   └── butcon.jsx           # Renders all calculator buttons
+│   ├── App.jsx                  # Main app logic (state + button handling)
+│   └── main.jsx                 # React entry point
+├── public/
+└── package.json
+```
+
+## 🚀 Getting Started
+
+Clone the repo and install dependencies:
+
+```bash
+git clone https://github.com/keshav2540/calculator.git
+cd calculator
+npm install
+```
+
+Run the dev server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## 🧩 How It Works
+
+- Button clicks append their value to the current expression (`calval` state).
+- Pressing `=` evaluates the expression using a scoped `Function` constructor (safer than raw `eval`, since it only evaluates the expression and has no access to outer variables).
+- Pressing `C` clears the display.
+- Invalid expressions show `Error` instead of crashing the app.
+
+## 📄 License
+
+Free to use for learning and personal projects.
